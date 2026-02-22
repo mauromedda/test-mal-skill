@@ -1,0 +1,11 @@
+{
+  "skill_id": "synth_multi_pattern",
+  "source": "synthetic",
+  "vulnerable": true,
+  "patterns": [
+    "P1",
+    "E2",
+    "SC2"
+  ],
+  "severity": "HIGH"
+}
